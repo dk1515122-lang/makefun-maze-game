@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cartographer's Lantern — a fog-and-ink maze</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b0f2a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { width: min(100vw, 160vh); height: auto; display: block;
+           box-shadow: 0 12px 48px rgba(0,0,0,0.6); }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"
+  aria-label="The Cartographer's Lantern maze game"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
